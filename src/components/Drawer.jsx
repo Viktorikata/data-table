@@ -17,7 +17,7 @@ export default function Drawer({ open, onClose, row, onRequestReport }) {
 
   const handleRequestReport = async () => {
     setRequesting(true);
-    await onRequestReport(row.id); // обновит reportRequestedAt в App.jsx
+    await onRequestReport(row.id); 
     setRequesting(false);
   };
 
